@@ -1,0 +1,37 @@
+/* Ajustes generales de diseño responsivo (index.html y cruzverde.html)
+
+   1) Pie de página: tenía un ancho fijo de 1100 px y generaba scroll horizontal
+      en pantallas de 992 a 1100 px. Ahora se adapta al ancho disponible.
+*/
+.quick-stack-5 {
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* 2) Celular y tablet pequeña (index.html)
+   Problema: la sección de proyectos tenía una altura fija (2000 px / 3100 px) y el
+   carrusel de proyectos adicionales sobresalía, quedando encima de la sección Contacto.
+   Solución: dejar que las alturas se adapten al contenido. */
+@media screen and (max-width: 767px) {
+  .section-4 {
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .container-9 {
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  .slider {
+    height: auto;
+  }
+
+  .slide,
+  .slide-2,
+  .slide-3,
+  .slide-4 {
+    height: auto;
+    min-height: 0;
+  }
+}

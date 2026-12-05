@@ -1,0 +1,132 @@
+/* Sección de TikToks en cruzverde.html */
+.tiktoks-grid {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 32px;
+  padding: 24px 24px 8px;
+  background-color: #fbf8fc;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tiktok-item {
+  flex: 1 1 220px;
+  max-width: 280px;
+  margin: 0;
+  display: flex;
+  flex-flow: column;
+}
+
+.tiktok-item video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background-color: #000;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.tiktok-item figcaption {
+  padding-top: 12px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 21px;
+}
+
+.tiktok-item .tiktok-titulo {
+  display: block;
+  font-weight: 700;
+}
+
+.tiktok-item .tiktok-rol {
+  display: block;
+}
+
+@media screen and (max-width: 479px) {
+  .tiktoks-grid {
+    padding: 16px 16px 8px;
+    gap: 24px;
+  }
+
+  .tiktok-item {
+    flex-basis: 100%;
+    max-width: 320px;
+  }
+}
+
+/* Videos verticales de Campañas Multicanal (reemplazan los embeds de YouTube) */
+.video-pmax {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  align-self: center;
+  background-color: #000;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Lista de la sección Desafíos */
+.lista-desafios {
+  padding-left: 20px;
+}
+
+.lista-desafios li {
+  margin-bottom: 6px;
+}
+
+/* Campañas Multicanal: fila con imagen estática + video vertical.
+   Reemplaza la grilla de Webflow, que recortaba el video en algunos anchos de pantalla. */
+.multicanal-fila {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  padding: 20px 20px 32px;
+  box-sizing: border-box;
+  background-color: #fbf8fc;
+}
+
+.multicanal-img {
+  flex: 1 1 280px;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+}
+
+.multicanal-img img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+}
+
+.multicanal-video {
+  flex: 0 0 300px;
+  max-width: 100%;
+}
+
+.multicanal-video .video-pmax {
+  margin: 0;
+}
+
+.multicanal-fila ~ .text-block-8 {
+  padding-top: 8px;
+}
+
+@media screen and (max-width: 479px) {
+  .multicanal-fila {
+    padding: 16px 16px 24px;
+    gap: 24px;
+  }
+
+  .multicanal-video {
+    flex-basis: 100%;
+    max-width: 300px;
+  }
+}
